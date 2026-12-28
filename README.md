@@ -7,7 +7,8 @@ A free video player for Android.
 
 ## Screenshots
 
-(drag your screenshots here)
+<img width="1280" height="480" alt="pixel-player-banner" src="https://github.com/user-attachments/assets/e46c6f22-ac8b-4068-bec2-e448eab08ba5" />
+
 
 ## Features
 - **Gesture controls:** swipe on the left for brightness and on the right for volume
