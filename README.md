@@ -1,6 +1,6 @@
 <img alt="Pixel Player banner" src="https://github.com/user-attachments/assets/e46c6f22-ac8b-4068-bec2-e448eab08ba5" />
 
-# Pixel Player
+# video Player
 
 A free video player for Android.
 
