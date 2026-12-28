@@ -1,14 +1,11 @@
 
 # Pixel Player
-
+<img width="1280" height="480" alt="pixel-player-banner" src="https://github.com/user-attachments/assets/e46c6f22-ac8b-4068-bec2-e448eab08ba5" />
 A free video player for Android.
 
 ## Download
 [**Download APK**](app-debug.apk?raw=true)
 
-## Screenshots
-
-<img width="1280" height="480" alt="pixel-player-banner" src="https://github.com/user-attachments/assets/e46c6f22-ac8b-4068-bec2-e448eab08ba5" />
 ## Screenshots
 
 <p align="center">
