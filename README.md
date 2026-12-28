@@ -1,6 +1,7 @@
+<img alt="Pixel Player banner" src="https://github.com/user-attachments/assets/e46c6f22-ac8b-4068-bec2-e448eab08ba5" />
 
 # Pixel Player
-<img width="1280" height="480" alt="pixel-player-banner" src="https://github.com/user-attachments/assets/e46c6f22-ac8b-4068-bec2-e448eab08ba5" />
+
 A free video player for Android.
 
 ## Download
@@ -16,7 +17,6 @@ A free video player for Android.
   <img width="16%" alt="Screenshot 5" src="https://github.com/user-attachments/assets/81e3170d-43c7-430f-95cb-3e1741610330" />
   <img width="16%" alt="Screenshot 6" src="https://github.com/user-attachments/assets/42e91fe8-48bd-46bb-9ac2-f740d5495d31" />
 </p>
-
 
 ## Features
 - **Gesture controls:** swipe on the left for brightness and on the right for volume
@@ -39,3 +39,6 @@ A free video player for Android.
 
 ## Feedback
 This app is free. Please share your feedback or report bugs in [Issues](../../issues).
+
+## License
+Released under the [MIT License](LICENSE).
